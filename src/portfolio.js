@@ -117,7 +117,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "The University of Alabama",
-      logo: require("./assets/images/programmer.svg"),
+      logo: require("./assets/images/UA.png"),
       subHeader: "Ph.D. Civil Engineering, GPA: 3.7/4.0",
       duration: "August 2022 - Present",
       desc:
@@ -129,7 +129,7 @@ const educationInfo = {
     },
     {
       schoolName: "Thapar Institute of Engineering and Technology",
-      logo: require("./assets/images/programmer.svg"),
+      logo: require("./assets/images/tu.jpg"),
       subHeader: "M.E. Structural Engineering, GPA: 9.2/10.0",
       duration: "August 2020 - August 2022",
       desc:
@@ -141,7 +141,7 @@ const educationInfo = {
     },
     {
       schoolName: "Thapar Institute of Engineering and Technology",
-      logo: require("./assets/images/programmer.svg"),
+      logo: require("./assets/images/tu.jpg"),
       subHeader: "B.E. Civil Engineering, GPA: 7.7/10.0",
       duration: "August 2016 - August 2020",
       desc:
